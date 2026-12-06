@@ -1,48 +1,13 @@
 {
   "username": "marcoskaiky",
-  "generated_at": "2026-12-05T15:44:54+00:00",
+  "generated_at": "2026-12-06T15:46:41+00:00",
   "range": {
-    "from": "2025-11-30",
-    "to": "2026-12-05"
+    "from": "2025-12-07",
+    "to": "2026-12-06"
   },
-  "total": 186,
-  "total_label": "186 contributions in the last year",
+  "total": 187,
+  "total_label": "187 contributions in the last year",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1860,15 +1825,20 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
     "current_streak": {
-      "length": 3,
+      "length": 4,
       "start": "2026-12-02",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "longest_streak": {
       "length": 111,
@@ -1879,10 +1849,9 @@
       "date": "2026-06-15",
       "count": 18
     },
-    "active_days": 125,
-    "tracked_days": 371,
+    "active_days": 126,
+    "tracked_days": 365,
     "monthly": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 11,
@@ -1895,7 +1864,7 @@
       "2026-09": 39,
       "2026-10": 36,
       "2026-11": 30,
-      "2026-12": 3
+      "2026-12": 4
     }
   }
 }

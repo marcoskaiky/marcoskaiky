@@ -1,12 +1,12 @@
 {
   "username": "marcoskaiky",
-  "generated_at": "2026-12-09T21:17:39+00:00",
+  "generated_at": "2026-12-10T23:01:32+00:00",
   "range": {
     "from": "2025-12-07",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
   },
-  "total": 190,
-  "total_label": "190 contributions in the last year",
+  "total": 189,
+  "total_label": "189 contributions in the last year",
   "days": [
     {
       "date": "2025-12-07",
@@ -1505,8 +1505,8 @@
     },
     {
       "date": "2026-10-02",
-      "count": 3,
-      "level": 2
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2026-10-03",
@@ -1845,15 +1845,20 @@
     },
     {
       "date": "2026-12-09",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-10",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
     "current_streak": {
-      "length": 7,
+      "length": 8,
       "start": "2026-12-02",
-      "end": "2026-12-08"
+      "end": "2026-12-09"
     },
     "longest_streak": {
       "length": 111,
@@ -1864,8 +1869,8 @@
       "date": "2026-06-15",
       "count": 18
     },
-    "active_days": 129,
-    "tracked_days": 368,
+    "active_days": 130,
+    "tracked_days": 369,
     "monthly": {
       "2025-12": 0,
       "2026-01": 0,
@@ -1877,9 +1882,9 @@
       "2026-07": 0,
       "2026-08": 23,
       "2026-09": 39,
-      "2026-10": 36,
+      "2026-10": 34,
       "2026-11": 30,
-      "2026-12": 7
+      "2026-12": 8
     }
   }
 }

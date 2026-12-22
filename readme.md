@@ -1,28 +1,17 @@
-<div align="center">
+<p>
+  <a href="https://marcoskaiky.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/topo-dark.svg"><img src="./assets/topo.svg" width="100%" alt="Marcos Kaiky, Software Engineer"></picture></a>
+</p>
 
-<h3><code>marcos@github ~ $ ./contributions.sh</code></h3>
+Trabalho com back-end e IA aplicada. Gosto de problemas em que o software precisa entender os dados de um negócio: desenho o banco, construo a API e, quando faz sentido, coloco um LLM para responder com base neles.
 
-<img src="./contrib-heatmap.svg" width="860" alt="Calendario de contribuicoes do ultimo ano" />
+**Portfólio: [marcoskaiky.vercel.app](https://marcoskaiky.vercel.app/)**
 
-<br><br>
-
-<h3><code>marcos@github ~ $ whoami</code></h3>
-
-<table>
-  <tr>
-    <td valign="top"><img src="./portrait-ascii.svg" width="370" alt="Retrato em ASCII" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Cartao de perfil" /></td>
-  </tr>
-</table>
+[Currículo](https://marcoskaiky.vercel.app/assets/cv/Marcos-Kaiky-Curriculo.pdf) · [LinkedIn](https://www.linkedin.com/in/marcos-kaiky-garcia-a4b04622b/) · [E-mail](mailto:mkaikygarcia@gmail.com) · [Instagram](https://www.instagram.com/marcoskrgarcia/)
 
 <br>
 
-<h3><code>marcos@github ~ $ cat contact.txt</code></h3>
+<p>
+  <a href="https://marcoskaiky.vercel.app/#conhecimentos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack.svg" width="100%" alt="Stack em camadas. Tela: JavaScript, Vue 3, React e React Native. API: Node.js, NestJS, TypeScript, Java, Spring Boot e PHP. IA: Python, RAG, agentes, OpenCV e MediaPipe. Banco: PostgreSQL, pgvector, MySQL e Oracle. Nuvem: AWS Lambda, Docker, Kubernetes e Git."></picture></a>
+</p>
 
-[**LinkedIn**](https://linkedin.com/in/marcos-kaiky) · [**Instagram**](https://instagram.com/marcosrogarcia) · [**Email**](mailto:mkaikygarcia@gmail.com)
-
-<br>
-
-<sub><code>contrib-heatmap.svg</code> se atualiza sozinho todo dia via GitHub Actions · <a href="./scripts">fonte</a></sub>
-
-</div>
+<sub>Também: Pandas, PL/SQL, TOTVS Protheus (AdvPL) e Philips Tasy · Tudo aqui é SVG, sem GIF nem JavaScript · [código](./scripts/figuras.py)</sub>
